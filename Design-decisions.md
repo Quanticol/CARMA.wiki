@@ -1,0 +1,1 @@
+1. VariableName must have the same type across the entire model
