@@ -16,18 +16,23 @@
 ![ms04](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/manualsim/ms_04.png)
 
 ![ms05](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/manualsim/ms_05.png)
-![ms06](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/manualsim/ms_06.png)
 
 6 - The simulator should then simulate the system, and printout the measures to the console view
 
-![ms07](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/manualsim/ms_07.png)
+![ms06](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/manualsim/ms_06.png)
 
 7 - The measures block is declared in the carma model
 
-![ms08](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/manualsim/ms_08.png)
+![ms07](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/manualsim/ms_07.png)
 
 8 - Put the console output to full screen
 
+![ms08](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/manualsim/ms_08.png)
+
+9 - For each measure, we see the name of the measure, the arguments that measure was declared with and then then the output results:
+
 ![ms09](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/manualsim/ms_09.png)
+
 ![ms10](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/manualsim/ms_10.png)
+
 ![ms11](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/manualsim/ms_11.png)
