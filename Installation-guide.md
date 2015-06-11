@@ -54,11 +54,11 @@
 
 ![New >> File](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/install/install_14.png)
 
-15 - Enter a name for your model, the file **must** have the extention of .carma, press Finish
+15 - All models are created and edited inside the /src/ folder of the project
 
 ![create .carma file](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/install/install_15.png)
 
-16 - Press 'Yes' when asked if you want to add the Xtext nature
+16 - The files generated for use with the simulator are found under /src-gen/
 
 ![Press 'Yes'](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/install/install_16.png)
 
