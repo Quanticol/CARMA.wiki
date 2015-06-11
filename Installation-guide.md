@@ -14,7 +14,7 @@
 
 ![Select all and press Next](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/install/install_04.png)
 
-5 - The application will then find all the dependencies and get the plug-in for you
+5 - The application will then find all the dependencies and get the plug-in for you (this can take some time as the application has to look up dependencies from other sites)
 
 ![..waiting](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/install/install_05.png)
 
