@@ -6,11 +6,9 @@
 
 ![ms02](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/manualsim/ms_02.png)
 
-3 - Expand the src-gen folder
+3 - Expand the src-gen folder. Under carma.[modelname] you should find a series of files. There will be a file named after one of the declared systems in the .carma model created. In the template Model.carma there is a system block called "Simple" `system Simple{}`, therefore we see a generated system file here called "Simple.java". There is one system file per declared system block.
 
 ![ms03](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/manualsim/ms_03.png)
-
-4 - Under carma.[modelname] you should find a series of files. There will be a file named after one of the declared systems in the .carma model created. In the template Model.carma there is a system block called "Simple" `system Simple{}`, therefore we see a generated system file here called "Simple.java". There is one system file per declared system block.
 
 ![ms04](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/manualsim/ms_04.png)
 
