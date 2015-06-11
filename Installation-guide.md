@@ -42,7 +42,7 @@
 
 ![File >> New >> Project..](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/install/install_11.png)
 
-12 - Select General >> Project
+12 - Select CARMA >> CARMA Project
 
 ![General >> Project](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/install/install_12.png)
 
@@ -50,7 +50,7 @@
 
 ![Enter a Project name, and press Finish](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/install/install_13.png)
 
-14 - Now to create a model, right click on the project folder you just created, and select New >> File
+14 - This will now open a CARMA model with a template model loaded into the CARMA editor
 
 ![New >> File](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/install/install_14.png)
 
