@@ -1,12 +1,12 @@
-1 - In order to perform a manual simulation, we need to run the generated files from the model as a Java application
+1 - In order to perform a manual simulation, we need to run the generated files from the model as a Java application. Expand the Project folder.
 
 ![ms01](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/manualsim/ms_01.png)
 
-2 - Expand the Project folder
+2 - Expand the src-gen folder.
 
 ![ms02](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/manualsim/ms_02.png)
 
-3 - Expand the src-gen folder. Under carma.[modelname] you should find a series of files. There will be a file named after one of the declared systems in the .carma model created. In the template Model.carma there is a system block called "Simple" `system Simple{}`, therefore we see a generated system file here called "Simple.java". There is one system file per declared system block.
+3 - Under carma.[modelname] you should find a series of files. There will be a file named after one of the declared systems in the .carma model created. In the template Model.carma there is a system block called "Simple" `system Simple{}`, therefore we see a generated system file here called "Simple.java". There is one system file per declared system block.
 
 ![ms03](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/manualsim/ms_03.png)
 
