@@ -1,37 +1,38 @@
-1 - In order to perform a manual simulation, we need to run the generated files from the model as a Java application. Expand the Project folder.
+1 - You have a complete model, and you would like to run a simulation.
 
-![ms01](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/simulate/sim_1.png)
+![sim01](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/simulate/sim_1.png)
 
-2 - Expand the src-gen folder.
+2 - In the main tool-bar click Carma >> Simulate
 
 ![ms02](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/simulate/sim_2.png)
 
-3 - Under carma.[modelname] you should find a series of files. There will be a file named after one of the declared systems in the .carma model created. In the template Model.carma there is a system block called "Simple" `system Simple{}`, therefore we see a generated system file here called "Simple.java". There is one system file per declared system block.
+3 - Select the Model you should like to simulate (in this case the model is called Example), and the System (Simple)
 
 ![ms03](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/simulate/sim_3.png)
 
-5 - Right click the system .java file, and select "Run as >> Java Application"
-
+4 - Select the measures you should like to use
 
 ![ms04](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/simulate/sim_4.png)
 
+5 - Define the simulation time (deadline), the number of simulations (iterations) and the number of sampling points in the time (samplings)
+
 ![ms05](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/simulate/sim_5.png)
 
-6 - The simulator should then simulate the system, and printout the measures to the console view
+6 - The simulator should then simulate the system, and printout the measures to the Experiments Results View
 
 ![ms06](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/simulate/sim_6.png)
 
-7 - The measures block is declared in the carma model
+7 - To view all the measures, click Maximise
 
 ![ms07](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/simulate/sim_7.png)
 
 8 - Put the console output to full screen
 
-![ms08](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/simulate/sim_08.png)
+![ms08](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/simulate/sim_8.png)
 
 9 - For each measure, we see the name of the measure, the arguments that measure was declared with and then then the output results:
 
-![ms09](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/simulate/sim_09.png)
+![ms09](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/simulate/sim_9.png)
 
 ![ms10](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/simulate/sim_10.png)
 
