@@ -3,4 +3,4 @@
 Welcome to the eu.quanticol.carma wiki!
 
 * [Installation Guide](https://github.com/quanticol/CARMA/wiki/Installation-guide) 
-* [Manual simulation](https://github.com/Quanticol/CARMA/wiki/Manual-simulation)
+* [Simulation](https://github.com/Quanticol/CARMA/wiki/Simulation)
