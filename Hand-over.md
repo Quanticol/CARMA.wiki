@@ -15,8 +15,8 @@ MS
 * Simulator
 
 UI
-*Wizard
-*Views
+* Wizard
+* Views
 
 Tests/Resources
 * packages used to test the tool
