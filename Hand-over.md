@@ -45,23 +45,22 @@ The Simulator was exclusively developed by ML. However the ExperimentJob was cre
 
 The Editor, Wizards and Views are managed by the Eclipse UI thread. A Job thread is scheduled in the SimulationWizard
 
-`	public boolean performFinish() {`
+`	public boolean performFinish() {
+		experiment = new ExperimentJob(this.deadlineAndIterations.getDeadline(), 
+				this.deadlineAndIterations.getSamplings(), 
+				this.deadlineAndIterations.getIterations(), 
+				this.modelAndSystemPage.getSystem(), 
+				this.measuresPage.getMeasures(), 
+				this.modelAndSystemPage.getModel(),
+				this.modelAndSystemPage.getModelName());
 		
-		`experiment = new ExperimentJob(this.deadlineAndIterations.getDeadline(), `
-				`this.deadlineAndIterations.getSamplings(), `
-				`this.deadlineAndIterations.getIterations(), `
-				`this.modelAndSystemPage.getSystem(), `
-				`this.measuresPage.getMeasures(), `
-				`this.modelAndSystemPage.getModel(),`
-				`this.modelAndSystemPage.getModelName());`
+		updateView();
 		
-		`updateView();`
+		experiment.setUser(true);
+		experiment.schedule();
 		
-		`experiment.setUser(true);`
-		`experiment.schedule();`
-		
-		`return true;`
-	`}`
+		return true;
+	}`
 
 ## Summary workflow
 
