@@ -66,6 +66,26 @@ The Editor, Wizards and Views are managed by the Eclipse UI thread. A Job thread
 	}
 ```
 
+An ExperimentJob updates the ExperimentsResultsView using this method
+
+```
+	public void updateView(){
+		
+		ExperimentJob job = this;
+		Display.getDefault().asyncExec(new Runnable() 
+		{ 
+			public void run() {
+				try {
+					PlatformUI.getWorkbench().getActiveWorkbenchWindow().getActivePage().showView(ExperimentResultsView.ID);
+					ExperimentResultsView.update(job);
+				} catch (PartInitException e) {
+					e.printStackTrace();
+				}
+			}
+		});
+	}
+```
+
 ## Summary workflow
 
 ![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/WorkflowFull.png)
@@ -113,7 +133,6 @@ UI
 Tests/Resources
 * packages used to test the tool
 * resources like screenshots used on this wiki
-
 
 
 
