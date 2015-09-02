@@ -23,7 +23,7 @@ The work flow is as follows
 5. CARMA Results View - this contains a multi-table object that is updated by the completion of a scheduled ExperimentJob
 6. Now we have access to the measures from the UI thread, we can provide better statistical output. 
 
-## The packages that create the work flow
+## The packages
 
 ![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/WorkflowPackages.png)
 
@@ -34,7 +34,7 @@ The CARMA plugin tool is made out of pacakages
 * Tests
 * Resources
 
-## The threads of the workflow
+## The threads
 
 ![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/WorkflowThreads.png)
 
