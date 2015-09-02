@@ -126,7 +126,7 @@ FYI: I had to use two Composites in the View in order to provide a method of "Re
 
 ## xText / CARMA Editor 
 
-CARMA uses the [xText](http://www.eclipse.org/Xtext/) framework. The Validation, Type checking and code generation is supported by the xtext packages. These packages will in the future be managed in Italy.
+CARMA uses the [xText](http://www.eclipse.org/Xtext/) framework. The writing of CARMA models in the CARMA language, the validation, type checking and code generation is supported by the xtext packages. These packages will in the future be managed in Italy.
 
 ![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/xText.png)
 
@@ -135,6 +135,7 @@ xText provides
 * the validator, and type checking
 * code generator (.java)
 * outline View 
+* access to models who have CarmaModel as an interface
 
 This package also provides the utility for class loading: `eu.quanticol.carma.core.ui.CarmaUiUtil.xtend`
 
@@ -148,9 +149,16 @@ HashMap<IResource,CarmaModel> models;
 this.models = util.getActiveModels();
 ```
 
-Once the models are load, we can call the methods for accessing the Systems and Measures. Each model uses CarmaModel as an interface, therefore the methods can be found in `eu.quanticol.carma.simulator.CarmaModel`
+Once the models are loaded, we can call the methods for accessing the Systems and Measures. Each model uses CarmaModel as an interface, therefore the methods can be found in `eu.quanticol.carma.simulator.CarmaModel`
 
-## Simulator / Italy
+## Simulator 
+
+The simulator was developed by ML. It requires:
+* A deadline (the simulation time)
+* Number of iterations (number of times we run a simulation)
+* Samplings (how many times the simulation is measured by measures)
+* Measures (what to measure)
+* A model that uses CarmaModel as an interface
 
 ![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/simulation.png)
 
