@@ -1,4 +1,8 @@
+This is some documentation written by CDW with the purpose of providing some insight into the design of the CARMA plug-in tool. It also has some discussion of the points in the architecture that provide access to either the underlying CARMA project, or the Eclipse plug-in UI thread.
+
 ## Overview of the tool.
+
+
 
 ![Work flow](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/Workflow.png)
 
