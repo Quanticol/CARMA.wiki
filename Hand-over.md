@@ -86,7 +86,7 @@ An eu.quanticol.carma.ui.laboratory.ExperimentJob updates the eu.quanticol.carma
 	}
 ```
 
-I had to use two Composites in the View in order to provide a method of "Refreshing" the View when a new ExperimentJob has completed. Below is the method called in the Experiment Results View
+FYI: I had to use two Composites in the View in order to provide a method of "Refreshing" the View when a new ExperimentJob has completed. Below is the method called in the Experiment Results View. This might be a useful strategy when building your own View.
 
 ```
 	public static void update(boolean flag){
