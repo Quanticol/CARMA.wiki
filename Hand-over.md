@@ -2,9 +2,9 @@ This is some documentation written by CDW with the purpose of providing some ins
 
 ## Overview of the tool.
 
-
-
 ![Work flow](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/Workflow.png)
+
+The current state of the tool provides the modeller with an Editor in which they can design a model, a Simulator, and some UI tools for creating simulations.
 
 The CARMA plugin tool
 * xtext
