@@ -1,4 +1,7 @@
 ## Overview of the tool.
+
+![Work flow](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/Workflow.png)
+
 The CARMA plugin tool
 * xtext
 * ms
