@@ -141,7 +141,7 @@ This package also provides the utility for class loading: `eu.quanticol.carma.co
 
 A demonstration of this class being used is found in `eu.quanticol.carma.ui.wizards.SimulationWizard`
 
-```
+```java
 CarmaUiUtil util = new CarmaUiUtil();
 //..
 HashMap<IResource,CarmaModel> models;
@@ -166,11 +166,13 @@ The simulator takes advantage of the apache math3 package. The measures are writ
 
 The ExperimentResultsView is a good example of the data from the measures being used (described later).
 
-## ExperimentJob / Edinburgh
+## ExperimentJob
 
 An ExperimentJob is essentially a Runnable. ExperimentJob is a subclass of Job, and is the normal way to start a process in a separate thread from the Eclipse UI thread (because you don't want long tasks running in the UI thread). The simulator is wrapped inside an ExperimentJob, so that a simulation is then run inside its own thread. The results can also be queried from the ExperimentJob
 
 The ExperimentJob also stores a copy of the CarmaModel, and the input from the Laboratory Wizard.
+
+The ExperimentJob was developed for use in the User Interface, and therefore was developed in Edinburgh. 
 
 ![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/ExperimentJob.png)
 
