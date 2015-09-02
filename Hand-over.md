@@ -1,3 +1,4 @@
+## Overview of the tool.
 The CARMA plugin tool
 * xtext
 * ms
@@ -5,20 +6,47 @@ The CARMA plugin tool
 * Tests
 * Resources
 
+## The packages that create the work flow
+
+## The threads of the workflow
+
+## Summary workflow
+
+## xText / Editor / Italy
 xText
 * editor (.carma)
 * validator, and type checking
 * code generator (.java)
 * CarmaSystem
 
+## Simulator / Italy
 MS
 * Simulator
 
+## ExperimentJob / Edinburgh
+
+## Experiment Wizard
 UI
 * Wizard
 * Views
 
+## Laboratory View
+
+## Experiment Results View
+
+## Better statistical presentation
+
+## Project configuration
 Tests/Resources
 * packages used to test the tool
 * resources like screenshots used on this wiki
+
+
+
+
+
+
+
+
+
 
