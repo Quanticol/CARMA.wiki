@@ -8,6 +8,12 @@ The work flow is as follows
 
 ![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/DataWorkflow.png)
 
+1. The modeller creates a model in the Editor (ASCII), the model has a System and Measures.
+2. The model is saved as a .carma file, this is validated and type checked by xText
+3. The model is auto-generated into a .java file
+4. The .java file is used to load a class, and in turn this is associated with an ExperimentJob, an ExperimentJob contains everything needed to run a simluation (described later)
+5. The ExperimentJob provides results
+
 ![Work flow](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/Workflow.png)
 
 1. The CARMA editor, for the design of CARMA models in the CARMA language, creation of .carma files and their auto-generated .java models
