@@ -45,7 +45,7 @@ The Simulator was exclusively developed by ML. However the ExperimentJob was cre
 
 The Editor, Wizards and Views are managed by the Eclipse UI thread. A Job thread is scheduled in the SimulationWizard
 
-`	@Override
+`
 	public boolean performFinish() {
 		
 		experiment = new ExperimentJob(this.deadlineAndIterations.getDeadline(), 
@@ -62,7 +62,8 @@ The Editor, Wizards and Views are managed by the Eclipse UI thread. A Job thread
 		experiment.schedule();
 		
 		return true;
-	}`
+	}
+`
 
 ## Summary workflow
 
