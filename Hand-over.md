@@ -29,10 +29,10 @@ The CARMA plugin tool is made out of these packages
 * xText
 * MS (Simulator)
 * Eclipse UI
-* Tests
-* Resources
+* Stats Packaging ([Nebula Visualization Widgets - Eclipse ](https://www.google.it/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0CCMQFjAAahUKEwj6iMjaoaPHAhWFWxQKHcKdC9s&url=http://eclipse.org/nebula/widgets/visualization/visualization.php&ei=MBbLVfqwEIW3UcK7rtgN&usg=AFQjCNEDEzUqh_8QItACn6pAXqSy3AtRUQ&sig2=b3Jc9-jDegcePkKCa_xIFA&bvm=bv.99804247,d.d24)
 
 ![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/WorkflowPackages.png)
+
 
 
 
