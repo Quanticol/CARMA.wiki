@@ -15,6 +15,8 @@ The CARMA plugin tool
 
 ## The threads of the workflow
 
+![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/WorkflowThreads.png)
+
 ## Summary workflow
 
 ## xText / Editor / Italy
