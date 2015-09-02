@@ -198,7 +198,7 @@ The LaboratoryView is for the storage of ExperimentJobs. At the time of this wri
 
 ![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/Experiments%20Result%20View.png)
 
-All ExperimentJobs make a call to the Singular Experiments Result View. They pass themselves as the argument. There are further classes for managing the ExperimentJob and converting the data into something that can be represented as a TableViewer.
+All ExperimentJobs make a call to the singular Experiments Result View. They pass themselves as the argument. There are further classes for managing the ExperimentJob and converting the data into something that can be represented as a TableViewer.
 
 ## Better statistical presentation
 
