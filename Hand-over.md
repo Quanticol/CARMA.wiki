@@ -126,7 +126,7 @@ FYI: I had to use two Composites in the View in order to provide a method of "Re
 
 ## xText / CARMA Editor 
 
-CARMA uses the [xText](http://www.eclipse.org/Xtext/) framework. The Validation, Type checking and code generation is supported by the development done in xtext. These packages will in the future be managed in Italy.
+CARMA uses the [xText](http://www.eclipse.org/Xtext/) framework. The Validation, Type checking and code generation is supported by the xtext packages. These packages will in the future be managed in Italy.
 
 ![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/xText.png)
 
@@ -134,6 +134,7 @@ xText provides
 * an editor (.carma)
 * the validator, and type checking
 * code generator (.java)
+* outline View 
 
 This package also provides the utility for class loading: `eu.quanticol.carma.core.ui.CarmaUiUtil.xtend`
 
