@@ -66,7 +66,7 @@ The Editor, Wizards and Views are managed by the Eclipse UI thread. A Job thread
 	}
 ```
 
-An eu.quanticol.carma.ui.laboratory.ExperimentJob updates the eu.quanticol.carma.ui.views.ExperimentsResultsView using this method
+An eu.quanticol.carma.ui.laboratory.ExperimentJob updates the eu.quanticol.carma.ui.views.ExperimentsResultsView using this method. NOTE: The method is asynchronous. 
 
 ```
 	public void updateView(){
