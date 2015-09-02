@@ -45,7 +45,7 @@ The Simulator was exclusively developed by ML. However the ExperimentJob was cre
 
 The Editor, Wizards and Views are managed by the Eclipse UI thread. A Job thread is scheduled in eu.quanticol.carma.ui.wizards.SimulationWizard using this method:
 
-```
+```java
 	@Override
 	public boolean performFinish() {
 		
@@ -68,7 +68,7 @@ The Editor, Wizards and Views are managed by the Eclipse UI thread. A Job thread
 
 An eu.quanticol.carma.ui.laboratory.ExperimentJob updates the eu.quanticol.carma.ui.views.ExperimentsResultsView using this method. NOTE: The method is asynchronous. 
 
-```
+```java
 	public void updateView(){
 		
 		ExperimentJob job = this;
@@ -88,7 +88,7 @@ An eu.quanticol.carma.ui.laboratory.ExperimentJob updates the eu.quanticol.carma
 
 FYI: I had to use two Composites in the View in order to provide a method of "Refreshing" the View when a new ExperimentJob has completed. Below is the method called in the Experiment Results View. This might be a useful strategy when building your own View.
 
-```
+```java
 	public static void update(boolean flag){
 		
 		if(flag)
@@ -198,6 +198,5 @@ UI
 Tests/Resources
 * packages used to test the tool
 * resources like screenshots used on this wiki
-
 
 
