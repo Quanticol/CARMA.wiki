@@ -33,12 +33,36 @@ The CARMA plugin tool is made out of these packages
 
 ![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/WorkflowPackages.png)
 
-The editor is provided by the xText package. The CARMA Laboratory Wizard uses tool from the xText package to access the underlying CARMA resources (described later). The Eclipse UI packages are 'normal' Eclipse plug-in extensions (developed here in Edinburgh). The xText package was mostly developed in Italy, but with some influence from Edinburgh, this will be managed in Italy in the future. The Simulator was exclusively developed by ML.
+The editor is provided by the xText package. The xText package was mostly developed in Italy, but with some influence from Edinburgh, this will be managed in Italy in the future. 
 
+The CARMA Laboratory Wizard uses tools from the xText package to access the underlying CARMA resources (described later). The Laboratory View and Results View are standard View classes. The Eclipse UI packages are 'normal' Eclipse plug-in extensions (developed here in Edinburgh).  
+
+The Simulator was exclusively developed by ML. However the ExperimentJob was created here in Edinburgh. The ExperimentJob wraps a simulator so that it can be called by UI methods.
 
 ## The threads
 
 ![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/WorkflowThreads.png)
+
+The Editor, Wizards and Views are managed by the Eclipse UI thread. A Job thread is scheduled in the SimulationWizard
+
+`	@Override
+	public boolean performFinish() {
+		
+		experiment = new ExperimentJob(this.deadlineAndIterations.getDeadline(), 
+				this.deadlineAndIterations.getSamplings(), 
+				this.deadlineAndIterations.getIterations(), 
+				this.modelAndSystemPage.getSystem(), 
+				this.measuresPage.getMeasures(), 
+				this.modelAndSystemPage.getModel(),
+				this.modelAndSystemPage.getModelName());
+		
+		updateView();
+		
+		experiment.setUser(true);
+		experiment.schedule();
+		
+		return true;
+	}`
 
 ## Summary workflow
 
@@ -87,7 +111,6 @@ UI
 Tests/Resources
 * packages used to test the tool
 * resources like screenshots used on this wiki
-
 
 
 
