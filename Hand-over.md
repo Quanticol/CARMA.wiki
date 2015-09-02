@@ -86,6 +86,33 @@ An eu.quanticol.carma.ui.laboratory.ExperimentJob updates the eu.quanticol.carma
 	}
 ```
 
+I had to use two Composites in the View in order to provide a method of "Refreshing" the View when a new ExperimentJob has completed. Below is the method called in the Experiment Results View
+
+```
+	public static void update(boolean flag){
+		
+		if(flag)
+			container.dispose();
+		GridLayout containerLayout = new GridLayout(2, false);
+		container = new Composite(ExperimentResultsView.parent, SWT.NONE);
+		container.setLayout(containerLayout);
+		
+		results = new ArrayList<ResultViewerWidget>();
+		if(ExperimentResultsView.measures != null){
+			for(int i = 0; i < measures.length; i++){
+				results.add(new ResultViewerWidget(container, 
+						((StatisticSampling<CarmaSystem>) experimentJob.getCollection().get(i)),
+						experimentJob.getSamples()));
+			}
+		}
+		
+		//refresh with new data
+		container.layout();
+		//need to refresh the parent too
+		parent.layout();
+	}
+```
+
 ## Summary workflow
 
 ![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/WorkflowFull.png)
@@ -139,7 +166,6 @@ UI
 Tests/Resources
 * packages used to test the tool
 * resources like screenshots used on this wiki
-
 
 
 
