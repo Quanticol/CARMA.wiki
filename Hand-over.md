@@ -43,7 +43,7 @@ The Simulator was exclusively developed by ML. However the ExperimentJob was cre
 
 ![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/WorkflowThreads.png)
 
-The Editor, Wizards and Views are managed by the Eclipse UI thread. A Job thread is scheduled in the SimulationWizard
+The Editor, Wizards and Views are managed by the Eclipse UI thread. A Job thread is scheduled in eu.quanticol.carma.ui.wizards.SimulationWizard using this method:
 
 ```
 	@Override
@@ -113,7 +113,6 @@ UI
 Tests/Resources
 * packages used to test the tool
 * resources like screenshots used on this wiki
-
 
 
 
