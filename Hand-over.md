@@ -2,20 +2,27 @@ This is some documentation written by CDW with the purpose of providing some ins
 
 ## Overview of the tool.
 
+The current state of the tool (02.09.15) provides the modeller with an Editor in which they can design a model, a Simulator for running the model, and some UI tools (Wizards and Views) for creating simulations and viewing results.
+
+The work flow is as follows
+
+![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/DataWorkflow.png)
+
 ![Work flow](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/Workflow.png)
 
-The current state of the tool provides the modeller with an Editor in which they can design a model, a Simulator, and some UI tools for creating simulations.
-
-The CARMA plugin tool
-* xtext
-* ms
-* ui
-* Tests
-* Resources
+1. The CARMA editor, for the design of CARMA models in the CARMA language, creation of .carma files and their auto-generated .java models
+2. The CARMA Laboratory Wizard, where simulations are created and then run
 
 ## The packages that create the work flow
 
 ![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/WorkflowPackages.png)
+
+The CARMA plugin tool is made out of pacakages
+* xText
+* MS
+* UI
+* Tests
+* Resources
 
 ## The threads of the workflow
 
@@ -68,7 +75,6 @@ UI
 Tests/Resources
 * packages used to test the tool
 * resources like screenshots used on this wiki
-
 
 
 
