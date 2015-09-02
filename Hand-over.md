@@ -10,7 +10,7 @@ The work flow is as follows
 
 1. The modeller creates a model in the Editor (ASCII), the model has a System and Measures.
 2. The model is saved as a .carma file, this is validated and type checked by xText
-3. The model is auto-generated into a .java file
+3. The model is auto-generated from .carma into a .java file
 4. The .java file is used to load a class, and in turn this is associated with an ExperimentJob, an ExperimentJob contains everything needed to run a simluation (described later)
 5. The ExperimentJob provides results
 
