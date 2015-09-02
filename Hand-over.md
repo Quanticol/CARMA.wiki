@@ -122,6 +122,7 @@ FYI: I had to use two Composites in the View in order to provide a method of "Re
 3. The ExperimentJob is stored by the Laboratory View
 4. The ExperimentJob is scheduled by the Wizard, and runs in its own thread
 5. The ExperimentJob completes, and asynchronously updates the CARMA Results View
+6. The ExperimentJob can be queried to gain access to the SummaryStatistics.
 
 ## xText / Editor / Italy
 
