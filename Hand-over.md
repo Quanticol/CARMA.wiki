@@ -180,17 +180,25 @@ The ExperimentJob was developed for use in the User Interface, and therefore was
 
 ![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/Experiment%20Wizard.png)
 
-UI
-* Wizard
-* Views
+The Experiment Wizard (or eu.quanticol.carma.ui.wizards.SimulationWizard) can create ExperimentJobs. This wizard picks up the model from any open CARMA editor. The Wizard has three nested WizardPages 
+
+* SelectModelAndSystemPage for Model and System selection (from the class loaded CarmaModel)
+* SelectMeasuresPage for Measure selection
+* SetDeadlineAndIterations for deadline, sampling and iteration definition
+
+Upon pressing finish, the ExperimentJob is scheduled.
 
 ## Laboratory View
 
 ![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/Laboratory%20View.png)
 
+The LaboratoryView is for the storage of ExperimentJobs. At the time of this writing it is still in development.
+
 ## Experiment Results View
 
 ![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/Experiments%20Result%20View.png)
+
+All ExperimentJobs make a call to the Singular Experiments Result View. They pass themselves as the argument. There are further classes for managing the ExperimentJob and converting the data into something that can be represented as a TableViewer.
 
 ## Better statistical presentation
 
@@ -198,5 +206,4 @@ UI
 Tests/Resources
 * packages used to test the tool
 * resources like screenshots used on this wiki
-
 
