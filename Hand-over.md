@@ -25,14 +25,16 @@ The work flow is as follows
 
 ## The packages
 
-![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/WorkflowPackages.png)
-
-The CARMA plugin tool is made out of pacakages
+The CARMA plugin tool is made out of these packages
 * xText
-* MS
-* UI
+* MS (Simulator)
+* Eclipse UI
 * Tests
 * Resources
+
+![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/WorkflowPackages.png)
+
+
 
 ## The threads
 
