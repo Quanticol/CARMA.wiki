@@ -162,8 +162,7 @@ The simulator was developed by ML. It requires:
 
 ![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/simulation.png)
 
-MS
-* Simulator
+The simulator takes advantage of the apache math3 package. The measures are written to [SummaryStatistics](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math3/stat/descriptive/SummaryStatistics.html) - these are used to provide the results. Therefore SummaryStatistics will be the input parameter for any results view.
 
 ## ExperimentJob / Edinburgh
 
