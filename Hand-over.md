@@ -19,7 +19,12 @@ The CARMA plugin tool
 
 ## Summary workflow
 
+![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/WorkflowFull.png)
+
 ## xText / Editor / Italy
+
+![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/xText.png)
+
 xText
 * editor (.carma)
 * validator, and type checking
@@ -27,19 +32,31 @@ xText
 * CarmaSystem
 
 ## Simulator / Italy
+
+![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/simulation.png)
+
 MS
 * Simulator
 
 ## ExperimentJob / Edinburgh
 
+![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/ExperimentJob.png)
+
 ## Experiment Wizard
+
+![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/Experiment%20Wizard.png)
+
 UI
 * Wizard
 * Views
 
 ## Laboratory View
 
+![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/Laboratory%20View.png)
+
 ## Experiment Results View
+
+![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/Experiments%20Result%20View.png)
 
 ## Better statistical presentation
 
