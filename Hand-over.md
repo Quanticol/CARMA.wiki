@@ -124,15 +124,30 @@ FYI: I had to use two Composites in the View in order to provide a method of "Re
 5. The ExperimentJob completes, and asynchronously updates the CARMA Results View
 6. The ExperimentJob can be queried to gain access to the SummaryStatistics.
 
-## xText / Editor / Italy
+## xText / CARMA Editor 
+
+CARMA uses the [xText](http://www.eclipse.org/Xtext/) framework. The Validation, Type checking and code generation is supported by the development done in xtext. These packages will in the future be managed in Italy.
 
 ![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/xText.png)
 
-xText
-* editor (.carma)
-* validator, and type checking
+xText provides
+* an editor (.carma)
+* the validator, and type checking
 * code generator (.java)
-* CarmaSystem
+
+This package also provides the utility for class loading: `eu.quanticol.carma.core.ui.CarmaUiUtil.xtend`
+
+A demonstration of this class being used is found in `eu.quanticol.carma.ui.wizards.SimulationWizard`
+
+```
+CarmaUiUtil util = new CarmaUiUtil();
+//..
+HashMap<IResource,CarmaModel> models;
+//..
+this.models = util.getActiveModels();
+```
+
+Once the models are load, we can call the methods for accessing the Systems and Measures. Each model uses CarmaModel as an interface, therefore the methods can be found in `eu.quanticol.carma.simulator.CarmaModel`
 
 ## Simulator / Italy
 
@@ -167,8 +182,6 @@ UI
 Tests/Resources
 * packages used to test the tool
 * resources like screenshots used on this wiki
-
-
 
 
 
