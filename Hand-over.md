@@ -164,7 +164,7 @@ The simulator was developed by ML. It requires:
 
 The simulator takes advantage of the apache math3 package. The measures are written to [SummaryStatistics](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math3/stat/descriptive/SummaryStatistics.html)
 
-The ExperimentResultsView is a good example of the data from the measures being used (Described later).
+The ExperimentResultsView is a good example of the data from the measures being used (described later).
 
 ## ExperimentJob / Edinburgh
 
