@@ -33,7 +33,7 @@ The CARMA plugin tool is made out of these packages
 
 ![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/WorkflowPackages.png)
 
-
+The editor is provided by the xText package. The CARMA Laboratory Wizard uses tool from the xText package to access the underlying CARMA resources (described later). The Eclipse UI packages are 'normal' Eclipse plug-in extensions (developed here in Edinburgh). The xText package was mostly developed in Italy, but with some influence from Edinburgh, this will be managed in Italy in the future. The Simulator was exclusively developed by ML.
 
 
 ## The threads
