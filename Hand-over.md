@@ -90,6 +90,12 @@ An eu.quanticol.carma.ui.laboratory.ExperimentJob updates the eu.quanticol.carma
 
 ![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/WorkflowFull.png)
 
+1. The modeller creates a CARMA model in the editor. This is auto-generated into a CARMAModel.
+2. The modeller uses the CARMA Laboratory Wizard to create an ExperimentJob
+3. The ExperimentJob is stored by the Laboratory View
+4. The ExperimentJob is scheduled by the Wizard, and runs in its own thread
+5. The ExperimentJob completes, and asynchronously updates the CARMA Results View
+
 ## xText / Editor / Italy
 
 ![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/xText.png)
