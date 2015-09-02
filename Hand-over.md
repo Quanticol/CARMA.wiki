@@ -11,6 +11,8 @@ The CARMA plugin tool
 
 ## The packages that create the work flow
 
+![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/WorkflowPackages.png)
+
 ## The threads of the workflow
 
 ## Summary workflow
