@@ -223,4 +223,21 @@ Once you have access to the project via Git, you will find this underlying folde
 
 ## How to create an update-site
 
-...
+1. update the version number of each plugin package that has been modified
+<screen shot>
+2. update the version number of the eu.quanticol.carma.core.sdk feature (if you are adding a new plugin, then 
+include it in the "Plug-ins" page)
+<screen shot>
+3. update eu.quanticol.carama.updatesite site.xml: remove the old feature, add the new feature
+<screen shot>
+4. Press "Build all"
+
+I'd suggest doing the build itself on a DICE machine. I have found that if it works on DICE it works everywhere else.
+
+The generated update-site needs to be found at `/afs/inf.ed.ac.uk/group/project/pepa/carma/web/updatesite`.
+1. copy the updatesite into a folder with this form: "updatesite_date_version"
+2. move the updatesite to `/afs/inf.ed.ac.uk/group/project/pepa/carma/web/`
+3. remove old softlink `rm updatesite` (and old updatesite as well if you need space)
+4. create softlink `ln -s updatesite_date_version updatesite`
+5. check update-site works from a fresh copy of Eclipse
+
