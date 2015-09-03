@@ -205,6 +205,10 @@ All ExperimentJobs make a call to the singular Experiments Result View. They pas
 Looking at how the ExperimentJob is passed to the Experiment Results View, and then processed, you might get some sense about how to extract the data from the measures. It is suggested that you try to use [Nebula Visualization Widgets - Eclipse ](https://www.google.it/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0CCMQFjAAahUKEwj6iMjaoaPHAhWFWxQKHcKdC9s&url=http://eclipse.org/nebula/widgets/visualization/visualization.php&ei=MBbLVfqwEIW3UcK7rtgN&usg=AFQjCNEDEzUqh_8QItACn6pAXqSy3AtRUQ&sig2=b3Jc9-jDegcePkKCa_xIFA&bvm=bv.99804247,d.d24) but this is only a suggestion.
 
 ## Project configuration
-Tests/Resources
-* packages used to test the tool
+
+Once you have access to the project via Git, you will find this underlying folder configuration:
+
+* RESOURCES - resources for web pages, images for the wiki
+* SIMULATION - eu.quanticol.carma.simulator : java classes required to simulate CARMA
+
 * resources like screenshots used on this wiki
