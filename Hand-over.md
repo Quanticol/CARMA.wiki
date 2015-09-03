@@ -2,14 +2,14 @@ This is some documentation written by CDW with the purpose of providing some ins
 
 ## Overview of the tool.
 
-The current state of the tool (02.09.15) provides the modeller with an Editor in which they can design a model, a Simulator for running the model, and some UI tools (Wizards and Views) for creating simulations and viewing results.
+The current state of the tool (02.09.15) provides the modeller with an Editor in which they can design a model, a Simulator for running models and collecting data, and some UI tools (Wizards and Views) for creating simulations and viewing results.
 
 The work flow is as follows
 
 ![](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/DataWorkflow.png)
 
-1. The modeller creates a model in the Editor (ASCII)
-2. The model is saved as a .carma file, this is validated and type checked
+1. The modeller creates a model in the Editor (ASCII), this is validated and type checked as the modeller writes
+2. The model is saved as a .carma file
 3. The model is auto-generated from .carma into a .java file
 4. The .java file is used to load/instansiate a CarmaModel class, and this is associated with an ExperimentJob, an ExperimentJob contains everything needed to run a simluation (described later)
 5. The ExperimentJob provides access to the results from the measures
