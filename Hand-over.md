@@ -212,6 +212,11 @@ Once you have access to the project via Git, you will find this underlying folde
 * SIMULATION -  
  * eu.quanticol.carma.simulator : java classes required to simulate CARMA
  * eu.quanticol.ms : the simulator and statistics packages
-
-
-* resources like screenshots used on this wiki
+* TESTS - example .carma models for testing
+* UI - eu.quanticol.carma.ui : SimulationWizard, ExperimentsResultView, SimulationLaboratoryView, SaveAsCSVWizard
+* UPDATESITE - eu.quanticol.carma.updatesite : See: how to make an update-site
+* XTEXT - 
+ * eu.quanticol.carma.core       : grammar, validation, type checking (language)
+ * eu.quanticol.carma.core.sdk   : the feature we use to create the entire project
+ * eu.quanticol.carma.core.tests : validation and code generation tests
+ * eu.quanticol.carma.core.ui    : Outline, Editor, "New CARMA Project...", template for initial Model
