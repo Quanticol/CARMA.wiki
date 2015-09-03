@@ -16,11 +16,11 @@ The work flow is as follows
 
 ![Work flow](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/Workflow.png)
 
-1. The CARMA editor, for the design of CARMA models in the CARMA language, creation of .carma files and their auto-generated .java models
-2. The CARMA Laboratory Wizard, where ExperimentJobs are created
-3. The CARMA Laboratory View, where ExperimentJobs are stored (So we don't have to keep using the Wizard)
-4. The ExperimentJob class, this class extends Job (and can therefore run in its own thread), scheduling an ExperimentJob runs a simulation
-5. CARMA Results View - this contains a multi-table object that is updated by the completion of a scheduled ExperimentJob
+1. The **CARMA editor**, for the design of CARMA models in the CARMA language, creation of .carma files and their auto-generated .java models
+2. The **CARMA Laboratory Wizard**, where ExperimentJobs are created
+3. The **CARMA Laboratory View**, where ExperimentJobs are stored (So we don't have to keep using the Wizard)
+4. The **ExperimentJob** class, this class extends Job (and can therefore run in its own thread), scheduling an ExperimentJob runs a simulation
+5. **CARMA Results View** - this contains a multi-table object that is updated by the completion of a scheduled ExperimentJob
 6. Now we have access to the measures from the UI thread, we can provide better statistical output. 
 
 ## The packages
