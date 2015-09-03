@@ -236,7 +236,7 @@ I'd suggest doing the build itself on a DICE machine. I have found that if it wo
 
 The generated update-site needs to be found at `/afs/inf.ed.ac.uk/group/project/pepa/carma/web/updatesite`.
 
-1. copy the updatesite into a folder with this form: "updatesite_date_version"
+1. copy the updatesite into a folder with this form: "updatesite_date_version" eg : `cp -pr CARMA/UPDATESITE/eu.quanticol.carma.updatesite/* ~/updatesite_020915_1.2/`
 2. move the updatesite to `/afs/inf.ed.ac.uk/group/project/pepa/carma/web/`
 3. remove old softlink `rm updatesite` (and old updatesite as well if you need space)
 4. create softlink `ln -s updatesite_date_version updatesite`
