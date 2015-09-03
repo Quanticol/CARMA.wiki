@@ -11,7 +11,7 @@ The work flow is as follows
 1. The modeller creates a model in the Editor (ASCII), this is validated and type checked as the modeller writes
 2. The model is saved as a .carma file
 3. The model is auto-generated into a .java file
-4. The .java file is used to load/instansiate a CarmaModel class, and this is associated with an ExperimentJob, an ExperimentJob contains everything needed to run a simluation (described later)
+4. The .java file is used to load/instansiate a class that uses the CarmaModel Interface, and this is associated with an ExperimentJob, an ExperimentJob contains everything needed to run a simluation (described later)
 5. The ExperimentJob provides access to the results from the measures
 
 ![Work flow](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/Workflow.png)
