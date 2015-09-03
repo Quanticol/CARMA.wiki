@@ -235,6 +235,7 @@ include it in the "Plug-ins" page)
 I'd suggest doing the build itself on a DICE machine. I have found that if it works on DICE it works everywhere else.
 
 The generated update-site needs to be found at `/afs/inf.ed.ac.uk/group/project/pepa/carma/web/updatesite`.
+
 1. copy the updatesite into a folder with this form: "updatesite_date_version"
 2. move the updatesite to `/afs/inf.ed.ac.uk/group/project/pepa/carma/web/`
 3. remove old softlink `rm updatesite` (and old updatesite as well if you need space)
