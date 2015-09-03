@@ -223,13 +223,13 @@ Once you have access to the project via Git, you will find this underlying folde
 
 ## How to create an update-site
 
-1. update the version number of each plugin package that has been modified
-<screen shot>
+1. update the version number of each plugin package that has been modified (plugin.xml - the below screenshot shows the plugin.xml for eu.quanticol.carma.core)
+![plugin.xml](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/plugin.xml.png)
 2. update the version number of the eu.quanticol.carma.core.sdk feature (if you are adding a new plugin, then 
 include it in the "Plug-ins" page)
-<screen shot>
+![feature.xml](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/feature.xml.png)
 3. update eu.quanticol.carama.updatesite site.xml: remove the old feature, add the new feature
-<screen shot>
+![site.xml](https://raw.githubusercontent.com/Quanticol/CARMA/master/RESOURCES/handOver/site.xml.png)
 4. Press "Build all"
 
 I'd suggest doing the build itself on a DICE machine. I have found that if it works on DICE it works everywhere else.
