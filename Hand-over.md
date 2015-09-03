@@ -209,7 +209,9 @@ Looking at how the ExperimentJob is passed to the Experiment Results View, and t
 Once you have access to the project via Git, you will find this underlying folder configuration:
 
 * RESOURCES - resources for web pages, images for the wiki
-* SIMULATION -  ** eu.quanticol.carma.simulator : java classes required to simulate CARMA
+* SIMULATION -  
+ * eu.quanticol.carma.simulator : java classes required to simulate CARMA
+ * eu.quanticol.ms : the simulator and statistics packages
 
 
 * resources like screenshots used on this wiki
