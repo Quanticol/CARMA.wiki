@@ -239,6 +239,6 @@ The generated update-site needs to be found at `/afs/inf.ed.ac.uk/group/project/
 1. copy the updatesite into a folder with this form: "updatesite_date_version" eg : `cp -pr CARMA/UPDATESITE/eu.quanticol.carma.updatesite/* ~/updatesite_020915_1.2/`
 2. move the updatesite to `/afs/inf.ed.ac.uk/group/project/pepa/carma/web/`
 3. remove old softlink `rm updatesite` (and old updatesite as well if you need space)
-4. create softlink `ln -s updatesite_date_version updatesite`
+4. create softlink `ln -s updatesite_date_version updatesite` (I use softlinks because it means the switch between versions can be faster, and if we had more space we could keep old versions on the site)
 5. check update-site works from a fresh copy of Eclipse
 
