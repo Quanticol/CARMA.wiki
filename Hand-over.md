@@ -220,3 +220,7 @@ Once you have access to the project via Git, you will find this underlying folde
  * eu.quanticol.carma.core.sdk   : the feature we use to create the entire project
  * eu.quanticol.carma.core.tests : validation and code generation tests
  * eu.quanticol.carma.core.ui    : Outline, Editor, "New CARMA Project...", template for initial Model
+
+## How to create an update-site
+
+...
